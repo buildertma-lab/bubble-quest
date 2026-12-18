@@ -1676,8 +1676,11 @@ function vvSaveCLikes(){
   try{localStorage.setItem(vvKey("clikes"),JSON.stringify(VV.myCLikes))}catch(e){}
   try{var w=window.Telegram&&Telegram.WebApp;if(w&&w.CloudStorage)w.CloudStorage.setItem("vv_clikes",JSON.stringify(Object.keys(VV.myCLikes)))}catch(e){}
 }
-function vvGetProg(id){try{return parseInt(localStorage.getItem(vvKey("p_"+id))||"0",10)||0}catch(e){return 0}}
-function vvSetProg(id,v){try{localStorage.setItem(vvKey("p_"+id),String(v))}catch(e){}}
+var VV_LOCK_MS=10*60*1000;
+function vvLockLeft(id){try{var t=parseInt(localStorage.getItem(vvKey("t_"+id))||"0",10)||0;if(!t)return 0;var left=VV_LOCK_MS-(Date.now()-t);return left>0?left:0}catch(e){return 0}}
+function vvFmtLeft(ms){var s=Math.max(0,Math.ceil(ms/1000));return p2(Math.floor(s/60))+":"+p2(s%60)}
+function vvGetProg(id){try{var t=parseInt(localStorage.getItem(vvKey("t_"+id))||"0",10)||0;if(t>0&&Date.now()-t>=VV_LOCK_MS){localStorage.removeItem(vvKey("p_"+id));localStorage.removeItem(vvKey("t_"+id));return 0}return parseInt(localStorage.getItem(vvKey("p_"+id))||"0",10)||0}catch(e){return 0}}
+function vvSetProg(id,v,req){try{if(v<=0){localStorage.removeItem(vvKey("p_"+id));localStorage.removeItem(vvKey("t_"+id));return}localStorage.setItem(vvKey("p_"+id),String(v));if(req&&v>=req)localStorage.setItem(vvKey("t_"+id),String(Date.now()))}catch(e){}}
 function vvGetDaily(){try{var d=JSON.parse(localStorage.getItem(vvKey("daily"))||"{}");return d.d===dayNow()?(+d.n||0):0}catch(e){return 0}}
 function vvIncDaily(){try{localStorage.setItem(vvKey("daily"),JSON.stringify({d:dayNow(),n:vvGetDaily()+1}))}catch(e){}}
 function vvIsOwner(){var u=tgUser();return String(u.id||"")===VV.ownerId||String(ME.id||"")===VV.ownerId}
