@@ -1911,7 +1911,7 @@ function vvRunAd(v,req){
       s--;
       if(s>0){if($("vvLsub"))$("vvLsub").textContent="Unlocking in "+s+"s...";return}
       clearInterval(iv);
-      var np=vvGetProg(v.id)+1;vvSetProg(v.id,np);vvIncDaily();
+      var np=vvGetProg(v.id)+1;vvSetProg(v.id,np,req);vvIncDaily();
       if(np>=req&&FBM){
         try{if(!localStorage.getItem(vvKey("vw_"+v.id))){localStorage.setItem(vvKey("vw_"+v.id),"1");col("vipVideos").doc(v.id).update({view_count:firebase.firestore.FieldValue.increment(1)}).catch(function(){})}}catch(e){}
       }
