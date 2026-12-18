@@ -1958,6 +1958,20 @@ function vvStart(){
 }
 var _vvs0=fbStart;fbStart=function(){_vvs0.apply(this,arguments);vvStart()};
 if(FBM)vvStart();
+setInterval(function(){
+  if(document.hidden||(cur!=="vipvideo"&&!VV.singleId))return;
+  var cds=document.querySelectorAll(".vv-cd[data-vid]"),expired=0;
+  for(var i=0;i<cds.length;i++){
+    var id=cds[i].getAttribute("data-vid"),ms=vvLockLeft(id);
+    if(ms<=0){vvGetProg(id);expired=1}
+    else cds[i].textContent="("+vvFmtLeft(ms)+")";
+  }
+  if(expired){
+    toast("⏰ ১০ মিনিট শেষ! ভিডিও আবার লক হয়েছে");
+    if(VV.singleId)vvDrawSingle(VV.singleId);
+    else if(cur==="vipvideo"){if(VV.tab==="liked")draw();else vvRenderCards()}
+  }
+},1000);
 vvDeepLink();
 draw();setTimeout(agSync,1500);setInterval(agSync,60000);
 </script>
