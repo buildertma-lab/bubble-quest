@@ -1701,10 +1701,12 @@ function vvAdminNetLabel(){
 }
 function vvCardHtml(v){
   var lk=!!VV.myLikes[v.id],lcnt=+(VV.likes[v.id]||0),cnt=vvGetProg(v.id),req=Math.max(1,+v.ad_watches_required||1),un=cnt>=req,vw=+(v.view_count||0),prem=v.premium===true||req>1;
+  if(un){try{if(!localStorage.getItem(vvKey("t_"+v.id)))localStorage.setItem(vvKey("t_"+v.id),String(Date.now()))}catch(e){}}
+  var leftMs=un?vvLockLeft(v.id):0;
   var netLbl=vvAdminNetLabel(),img=safeUrl(v.image_url)||"https://via.placeholder.com/400x225/1a1a2e/6366f1?text=VIP+VIRAL+VIDEOS";
   return "<div class='vv-card'><div class='vv-media'><img src='"+esc(img)+"' loading='lazy' onerror=\"this.src='https://via.placeholder.com/400x225/1a1a2e/6366f1?text=VIP+VIDEO'\">"+(prem?"<div class='vv-ptag'><i class='fas fa-crown'></i> PREMIUM</div>":"")+"<div class='vv-nbadge'><i class='fas fa-bullhorn'></i> "+esc(netLbl)+"</div><button class='vv-hbtn' onclick='event.stopPropagation();vvToggleLike("+Q(v.id)+")'><i class='"+(lk?"fas":"far")+" fa-heart' style='color:"+(lk?"#f43f5e":"#fff")+"'></i></button></div>"
   +"<div class='vv-meta'><div class='vv-mhdr'><h3>"+esc(v.name||"VIP Video")+"</h3><div class='vv-vcnt'><i class='fas fa-eye'></i> "+vw+"</div></div>"
-  +"<div class='vv-acts'><button class='vv-ubtn"+(un?" done":"")+"' onclick='vvWatchAd("+Q(v.id)+","+req+")'>"+(un?"<i class='fas fa-download'></i> DOWNLOAD":"<i class='fas fa-play'></i> WATCH AD ("+cnt+"/"+req+")")+"</button><button class='vv-lbtn' onclick='vvCopyLink("+Q(v.id)+")'><i class='fas fa-share-nodes'></i></button></div></div>"
+  +"<div class='vv-acts'><button class='vv-ubtn"+(un?" done":"")+"' onclick='vvWatchAd("+Q(v.id)+","+req+")'>"+(un?"<i class='fas fa-download'></i> DOWNLOAD <span class='vv-cd' data-vid='"+esc(v.id)+"'>("+(leftMs?vvFmtLeft(leftMs):"10:00")+")</span>":"<i class='fas fa-play'></i> WATCH AD ("+cnt+"/"+req+")")+"</button><button class='vv-lbtn' onclick='vvCopyLink("+Q(v.id)+")'><i class='fas fa-share-nodes'></i></button></div></div>"
   +"<div class='vv-sbar'><button class='vv-sbtn"+(lk?" liked":"")+"' onclick='vvToggleLike("+Q(v.id)+")'><i class='"+(lk?"fas":"far")+" fa-heart'></i><span>Like</span><span class='vv-scnt'>"+lcnt+"</span></button><button class='vv-sbar-c vv-sbtn cm' onclick='vvOpenComment("+Q(v.id)+")'><i class='fas fa-comment-dots'></i><span>Comment</span></button></div></div>";
 }
 function vvListHtml(){
