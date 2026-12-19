@@ -700,8 +700,9 @@ function claudeAsk(){return aiClaude(window.CLAUDE_KEY,window.CLAUDE_MODEL)}
 window.OR_KEY="";var ORM=null;
 function orModels(){if(ORM)return Promise.resolve(ORM);var pf=["gemini","llama-3.3","deepseek","qwen","mistral","gemma"],fb0=["meta-llama/llama-3.3-70b-instruct:free","google/gemma-3-27b-it:free","qwen/qwen3-235b-a22b:free"];function sc(m){for(var i=0;i<pf.length;i++)if(m.id.indexOf(pf[i])>=0)return i;return 9}
 return aiFetch("https://openrouter.ai/api/v1/models",{method:"GET"},12000).then(function(r){return r.json()}).then(function(j){var f=(j.data||[]).filter(function(m){return/:free$/.test(m.id)&&(m.context_length||0)>=16000}).sort(function(a,b){return sc(a)-sc(b)}),l=["openrouter/free"];f.slice(0,4).forEach(function(m){l.push(m.id)});ORM=l.length>1?l:["openrouter/free"].concat(fb0);return ORM}).catch(function(){ORM=["openrouter/free"].concat(fb0);return ORM})}
-function oaTry(base,key,mid,h,d,b){base=String(base||"").replace(/\/+$/,"").replace(/\/chat\/completions$/,"");var hd={"Authorization":"Bearer "+key,"Content-Type":"application/json"};if(/openrouter\.ai/.test(base))hd["X-Title"]="Tech BD Income";
-var bd={model:mid,messages:[{role:"system",content:SYSP()}].concat(h),stream:true};if(/api\.openai\.com/.test(base))bd.max_completion_tokens=900;else{bd.max_tokens=700;bd.temperature=0.7}
+function oaTry(base,key,mid,h,d,b){return oaTry1(base,key,mid,h,d,b,0).catch(function(e){var s=String((e&&e.message)||e);if(/^(400|422)\b/.test(s))return oaTry1(base,key,mid,h,d,b,1);throw e})}
+function oaTry1(base,key,mid,h,d,b,mg){base=String(base||"").replace(/\/+$/,"").replace(/\/chat\/completions$/,"");var hd={"Authorization":"Bearer "+key,"Content-Type":"application/json"};if(/openrouter\.ai/.test(base))hd["X-Title"]="Tech BD Income";
+var ms0;if(mg){ms0=h.slice();if(ms0.length&&ms0[0].role=="user")ms0[0]={role:"user",content:SYSP()+"\n\n"+ms0[0].content};else ms0.unshift({role:"user",content:SYSP()})}else ms0=[{role:"system",content:SYSP()}].concat(h);var bd={model:mid,messages:ms0,stream:true};if(/api\.openai\.com/.test(base))bd.max_completion_tokens=900;else{bd.max_tokens=700;if(!mg)bd.temperature=0.7}
 return aiRace(fetch(base+"/chat/completions",{method:"POST",headers:hd,body:JSON.stringify(bd)}),30000,"timeout").then(function(r){if(!r.ok)return aiHttpErr(r);
 var acc="",buf="";
 function feed(t){buf+=t;var ls=buf.split("\n");buf=ls.pop();for(var i=0;i<ls.length;i++){var l=ls[i].trim();if(l.indexOf("data:")!==0)continue;var p=l.slice(5).trim();if(p=="[DONE]")continue;var j;try{j=JSON.parse(p)}catch(e){continue}
@@ -723,6 +724,7 @@ return aiRace(col("settings").doc("ai").get(),8000,"timeout").then(function(d){v
 function aiRemoteP(P){(window.AI_REMOTE||[]).forEach(function(p){if(!p||p.on===false||!p.key||!AI_TYPES[p.type])return;var nm=String(p.name||p.type).slice(0,24),k=String(p.key),m=String(p.model||"");
 if(p.type=="anthropic")P.push([nm,function(){return aiClaude(k,m)}]);
 else if(p.type=="gemini")P.push([nm,function(){return aiGemini(k,m)}]);
+else if(p.baseUrl&&/openrouter\.ai/.test(p.baseUrl)&&m)P.push([nm,function(d,b){var h=aiHist(12);return orModels().then(function(ms){var L=[m].concat(ms.filter(function(x){return x!==m})),i=0,last;function nx(){if(i>=L.length)throw last||new Error("no model");var mm=L[i++];return oaTry(p.baseUrl,k,mm,h,d,b).then(function(x){if(x)return x;last=new Error(mm+" empty reply");return nx()},function(e){last=e;var q=String((e&&e.message)||e);if(/^(401|402|403)\b/.test(q)||/per.?day|daily|credits/i.test(q))throw e;return nx()})}return nx()})}])
 else if(p.baseUrl&&/^https:\/\//.test(p.baseUrl)&&m)P.push([nm,function(d,b){return oaTry(p.baseUrl,k,m,aiHist(12),d,b)}])})}
 function aiCall(){return firebase.functions().httpsCallable("aiSupport")({messages:aiHist(8)}).then(function(r){var x=r&&r.data&&r.data.text;return x?String(x).slice(0,1500):""})}
 function aiProviders(){var P=[];
