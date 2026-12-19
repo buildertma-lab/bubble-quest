@@ -697,7 +697,7 @@ window.CLAUDE_KEY="";window.CLAUDE_MODEL="claude-sonnet-5-5";
 function aiClaude(k,m){return aiFetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"Content-Type":"application/json","x-api-key":k,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},body:JSON.stringify({model:m||"claude-sonnet-5-5",max_tokens:900,system:SYSP(),messages:aiHist(12)})},30000).then(function(r){return r.ok?r.json():aiHttpErr(r)}).then(function(j){return((j&&j.content)||[]).map(function(x){return x.text||""}).join("").trim()})}
 function claudeAsk(){return aiClaude(window.CLAUDE_KEY,window.CLAUDE_MODEL)}
 
-window.OR_KEY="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";var ORM=null;
+window.OR_KEY="";var ORM=null;
 function orModels(){if(ORM)return Promise.resolve(ORM);var pf=["gemini","llama-3.3","deepseek","qwen","mistral","gemma"],fb0=["meta-llama/llama-3.3-70b-instruct:free","google/gemma-3-27b-it:free","qwen/qwen3-235b-a22b:free"];function sc(m){for(var i=0;i<pf.length;i++)if(m.id.indexOf(pf[i])>=0)return i;return 9}
 return aiFetch("https://openrouter.ai/api/v1/models",{method:"GET"},12000).then(function(r){return r.json()}).then(function(j){var f=(j.data||[]).filter(function(m){return/:free$/.test(m.id)&&(m.context_length||0)>=16000}).sort(function(a,b){return sc(a)-sc(b)}),l=["openrouter/free"];f.slice(0,4).forEach(function(m){l.push(m.id)});ORM=l.length>1?l:["openrouter/free"].concat(fb0);return ORM}).catch(function(){ORM=["openrouter/free"].concat(fb0);return ORM})}
 function oaTry(base,key,mid,h,d,b){base=String(base||"").replace(/\/+$/,"").replace(/\/chat\/completions$/,"");var hd={"Authorization":"Bearer "+key,"Content-Type":"application/json"};if(/openrouter\.ai/.test(base))hd["X-Title"]="Tech BD Income";
@@ -740,7 +740,7 @@ function aiReply(){AIBUSY=1;AIERR="";window.ORERR="";var b=$("cb");if(!b){AIBUSY
 var d=document.createElement("div");d.className="m ad";d.innerHTML='<span class="tp"><i></i><i></i><i></i></span>';b.appendChild(d);b.scrollTop=1e5;
 var fin=0,run=0,wd;
 function done(x,n){if(fin)return;fin=1;clearTimeout(wd);d.innerHTML=md(x);var s=document.createElement("small");s.textContent=n;d.appendChild(s);HIST.push({role:"assistant",content:x});pc("ad",x,n);AIBUSY=0;b.scrollTop=1e5}
-function fb(){if(fin)return;var q=HIST.length?HIST[HIST.length-1].content:"",r=botAnswer(q),er=window.ORERR?" \u00b7 "+window.ORERR:"";if(r)done(r,"Auto support"+er);else{sendQ(q);done(noAns(q),FBM?"Sent to admin":"Auto support"+er)}}
+function fb(){if(fin)return;var q=HIST.length?HIST[HIST.length-1].content:"",r=botAnswer(q),er=AIERR?" \u00b7 "+AIERR.slice(0,260):"";if(r)done(r,"Auto support"+er);else{sendQ(q);done(noAns(q),FBM?"Sent to admin":"Auto support"+er)}}
 function chain(){if(run||fin)return;run=1;aiRemote().then(function(){var P=aiProviders();if(!P.length)aiNote("AI","no provider configured");go(P)});
 function go(P){(function nx(i){if(fin)return;if(i>=P.length)return fb();var p=P[i];Promise.resolve().then(function(){return p[1](d,b)}).then(function(x){x=clean(x);if(x)done(x,"AI Support");else{aiNote(p[0],"empty reply");nx(i+1)}},function(e){aiNote(p[0],e);nx(i+1)})})(0)}}
 wd=setTimeout(fb,90000);
