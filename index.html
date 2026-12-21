@@ -1898,15 +1898,19 @@ function vvPlayAdminAd(onOk,onFail){
   }
   next();
 }
+function vvEnsureLink(v,cb){
+  if(v.download_link){cb();return}
+  col("vipVideos").doc(v.id).get().then(function(d){if(d.exists)v.download_link=d.data().download_link||"";cb()}).catch(function(){cb()});
+}
 function vvWatchAd(vid,req){
   var v=VV.videos.filter(function(x){return x.id===vid})[0];
   if(!v){toast("ভিডিও পাওয়া যায়নি!");return}
   var cnt=vvGetProg(v.id);
-  if(cnt>=req){var dl=safeUrl(v.download_link);if(dl)openU(dl);else toast("ডাউনলোড লিংক পাওয়া যায়নি");return}
+  if(cnt>=req){vvEnsureLink(v,function(){var dl=safeUrl(v.download_link);if(dl)openU(dl);else toast("ডাউনলোড লিংক পাওয়া যায়নি")});return}
   var lim=(FBM&&+FS.vipDailyLimit>0)?+FS.vipDailyLimit:20;
   if(vvGetDaily()>=lim){toast("আজকের লিমিট শেষ হয়েছে!");return}
   if(VV.busy)return;
-  VV.busy=1;VV.session={v:v,req:req};
+  VV.busy=1;VV.session={v:v,req:req};vvEnsureLink(v,function(){});
   vvRunAd(v,req);
 }
 function vvRunAd(v,req){
@@ -1963,7 +1967,13 @@ function vvStart(){
     if(VV.singleId)vvDrawSingle(VV.singleId);
     else if(cur==="vipvideo"){if(VV.tab==="home")vvRenderCards();else if(VV.tab==="liked")draw()}
   }
-  window.vvLoadVideos=function(force){if(window._vvBusy)return;if(!force&&Date.now()-(window._vvAt||0)<600000)return;window._vvBusy=1;col("vipVideos").get().then(function(s){window._vvBusy=0;window._vvAt=Date.now();vvApplyVideos(s)}).catch(function(){window._vvBusy=0;window._vvAt=Date.now()})};
+  window.vvLoadVideos=function(force){if(window._vvBusy)return;if(!force&&Date.now()-(window._vvAt||0)<600000)return;window._vvBusy=1;
+  var fin=function(){window._vvBusy=0;window._vvAt=Date.now()};
+  /* ১) GitHub Pages এর videos.json (Firestore রিড লাগে না)  ২) না পেলে আগের মতো Firestore */
+  fetch("videos.json?t="+Math.floor(Date.now()/300000),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    if(!j||!Array.isArray(j.v)||!j.v.length)throw 0;
+    fin();vvApplyVideos({docs:j.v.map(function(x){return{id:x.id,data:function(){var o=Object.assign({},x);delete o.id;return o}}})});
+  }).catch(function(){col("vipVideos").get().then(function(s){fin();vvApplyVideos(s)}).catch(fin)})};
   vvLoadVideos(true);
   setInterval(function(){if(!document.hidden)vvLoadVideos()},600000);
   document.addEventListener("visibilitychange",function(){if(!document.hidden)vvLoadVideos()});
