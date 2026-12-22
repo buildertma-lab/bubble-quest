@@ -457,109 +457,6 @@ nav button.on:not(.home) span{animation:nb .4s cubic-bezier(.2,1.5,.4,1)}@keyfra
 .gw button.hl:before{display:none}.gw .gl{width:44px;height:44px;border-radius:50%;object-fit:contain;display:block;margin:0 auto 10px;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.14)}
 .cnote{margin:10px 4px 0;font-size:11px;color:var(--mute);text-align:center;line-height:1.5}
 
-/* ===== VIP VIRAL VIDEO STYLES (SCOPED) ===== */
-.vv-wrap{color:#fff;padding-bottom:16px}
-.vv-hdr{position:relative;background:rgba(20,20,42,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:24px 18px 20px;border-radius:24px;text-align:center;border:1px solid rgba(255,255,255,.1);margin-bottom:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.45)}
-.vv-hdr:before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:conic-gradient(from 0deg,transparent,rgba(99,102,241,.22),transparent,rgba(236,72,153,.22),transparent,rgba(251,191,36,.18),transparent);animation:vvRot 20s linear infinite;z-index:0}
-.vv-hdr:after{content:'';position:absolute;inset:1px;background:linear-gradient(135deg,rgba(13,13,26,.96),rgba(20,20,42,.92));border-radius:23px;z-index:1}
-.vv-hdr>*{position:relative;z-index:2}
-@keyframes vvRot{to{transform:rotate(360deg)}}
-.vv-hglow{position:absolute;top:-36px;left:50%;transform:translateX(-50%);width:150px;height:95px;background:radial-gradient(ellipse,rgba(251,191,36,.38),transparent 70%);filter:blur(16px);z-index:2;pointer-events:none}
-.vv-logo-w{display:inline-flex;align-items:center;justify-content:center;width:78px;height:78px;margin-bottom:10px;position:relative}
-.vv-lring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#fbbf24,#f59e0b,#ec4899,#6366f1,#22d3ee,#fbbf24);animation:vvRot 8s linear infinite;filter:blur(5px);opacity:.65}
-.vv-limg{position:relative;width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid rgba(251,191,36,.65);box-shadow:0 0 24px rgba(251,191,36,.5);z-index:2;background:#1a1a2e}
-.vv-title{font-size:22px;font-weight:800;background:linear-gradient(135deg,#fbbf24 0%,#f59e0b 25%,#fff 50%,#fbbf24 75%,#f59e0b 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:0;letter-spacing:1.2px;text-transform:uppercase}
-.vv-sub{font-size:10.5px;color:#8f95b2;margin-top:6px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-.vv-ubadge{display:inline-flex;align-items:center;gap:7px;margin-top:10px;background:rgba(99,102,241,.14);border:1px solid rgba(99,102,241,.35);padding:5px 12px;border-radius:999px;font-size:11px;color:#a5b4fc;font-weight:700}
-.vv-ubadge img,.vv-uav{width:20px;height:20px;border-radius:50%;object-fit:cover;background:linear-gradient(135deg,#6366f1,#ec4899);display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:800}
-.vv-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:rgba(13,13,26,.92);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:6px;margin-bottom:14px}
-.vv-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 4px;border-radius:12px;color:#7a7f9a;font-size:10.5px;font-weight:700;font-family:'Hind Siliguri',sans-serif}
-.vv-tab i{font-size:15px}
-.vv-tab.on{background:rgba(251,191,36,.15);color:#fbbf24}
-.vv-stats{display:flex;gap:10px;margin-bottom:14px}
-.vv-stat{flex:1;background:#131328;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:12px 6px;text-align:center;position:relative;overflow:hidden}
-.vv-stat:before{content:'';position:absolute;top:0;left:0;right:0;height:2.5px}
-.vv-stat:nth-child(1):before{background:linear-gradient(90deg,#6366f1,#a855f7)}
-.vv-stat:nth-child(2):before{background:linear-gradient(90deg,#f43f5e,#ec4899)}
-.vv-stat:nth-child(3):before{background:linear-gradient(90deg,#fbbf24,#f59e0b)}
-.vv-stat>i{font-size:14px;display:block;margin-bottom:4px}
-.vv-stat:nth-child(1)>i{color:#a855f7}.vv-stat:nth-child(2)>i{color:#f43f5e}.vv-stat:nth-child(3)>i{color:#fbbf24}
-.vv-sval{font-size:20px;font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
-.vv-slbl{font-size:10px;color:#8a8fa8;font-family:'Hind Siliguri',sans-serif}
-.vv-srch{position:relative;margin-bottom:12px}
-.vv-sinput{width:100%!important;padding:14px 52px 14px 18px!important;border-radius:999px!important;background:#131328!important;border:1px solid rgba(255,255,255,.1)!important;color:#fff!important;font-size:13.5px!important;margin:0!important}
-.vv-sico{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#a855f7,#ec4899);display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;pointer-events:none}
-.vv-fscr{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin-bottom:10px;scrollbar-width:none}.vv-fscr::-webkit-scrollbar{display:none}
-.vv-fbtn{position:relative;padding:9px 16px;background:#131328;border:1px solid rgba(255,255,255,.09);color:#b8b8d4;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap;flex-shrink:0}
-.vv-fbtn.on{background:linear-gradient(135deg,#6366f1,#a855f7,#ec4899);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(99,102,241,.4)}
-.vv-fbadge{display:inline-flex;align-items:center;justify-content:center;margin-left:5px;background:#f43f5e;color:#fff;font-size:9px;font-weight:800;min-width:17px;height:17px;padding:0 5px;border-radius:999px}
-.vv-fbtn.on .vv-fbadge{background:#fff;color:#ec4899}
-.vv-cards{display:flex;flex-direction:column;gap:16px}
-.vv-card{background:#131328;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.09);box-shadow:0 10px 26px rgba(0,0,0,.35)}
-.vv-media{position:relative;padding-bottom:56.25%;background:linear-gradient(135deg,#1a1a2e,#0f0f23);overflow:hidden}
-.vv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vv-media:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72) 0%,transparent 55%);pointer-events:none}
-.vv-ptag{position:absolute;top:11px;left:11px;background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#1a1a1a;font-size:9.5px;font-weight:800;padding:4px 10px;border-radius:999px;display:flex;align-items:center;gap:4px;z-index:2}
-.vv-nbadge{position:absolute;bottom:11px;left:11px;background:rgba(0,0,0,.75);border:1px solid rgba(99,102,241,.5);color:#a5b4fc;font-size:9.5px;padding:4px 9px;border-radius:999px;font-weight:700;z-index:2;display:flex;align-items:center;gap:5px}
-.vv-hbtn{position:absolute;top:11px;right:11px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.22);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;z-index:2}
-.vv-meta{padding:13px 14px 14px}
-.vv-mhdr{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px}
-.vv-mhdr h3{margin:0;font-size:14.5px;line-height:1.45;font-weight:700;color:#fff;flex:1}
-.vv-vcnt{font-size:11px;color:#fcd34d;background:rgba(251,191,36,.12);padding:4px 9px;border-radius:999px;border:1px solid rgba(251,191,36,.3);font-weight:700;white-space:nowrap;flex-shrink:0}
-.vv-acts{display:flex;gap:8px}
-.vv-ubtn{flex:1;padding:12px;border-radius:12px;background:linear-gradient(135deg,#6366f1,#a855f7,#ec4899);color:#fff;font-weight:800;font-size:12px;letter-spacing:.6px;display:flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 14px rgba(99,102,241,.35)}
-.vv-ubtn.done{background:linear-gradient(135deg,#10b981,#059669);box-shadow:0 4px 14px rgba(16,185,129,.35)}
-.vv-lbtn{width:46px;background:#0d0d1a;border:1px solid rgba(255,255,255,.1);border-radius:12px;color:#818cf8;display:flex;align-items:center;justify-content:center;font-size:15px}
-.vv-sbar{display:flex;gap:8px;padding:10px 14px 12px;border-top:1px solid rgba(255,255,255,.06)}
-.vv-sbtn{flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:10px;color:#b8b8d4;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
-.vv-sbtn.liked{background:rgba(244,63,94,.16);border-color:rgba(244,63,94,.5);color:#fb7185}
-.vv-sbtn.cm{background:rgba(99,102,241,.14);border-color:rgba(99,102,241,.3);color:#a5b4fc}
-.vv-scnt{background:rgba(255,255,255,.1);padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:800}
-.vv-ibox{background:#131328;border-radius:20px;padding:18px;border:1px solid rgba(255,255,255,.09)}
-.vv-step{display:flex;gap:12px;margin-bottom:14px;align-items:flex-start}.vv-step:last-child{margin-bottom:0}
-.vv-snum{background:linear-gradient(135deg,#fbbf24,#d97706);color:#1a1a1a;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;flex-shrink:0}
-.vv-stext{font-size:13px;color:#b8b8d4;line-height:1.55;padding-top:3px;font-family:'Hind Siliguri',sans-serif}
-.vv-cmodal{position:fixed;inset:0;background:rgba(6,6,13,.86);backdrop-filter:blur(8px);z-index:100;display:none;align-items:flex-end;justify-content:center}
-.vv-cmodal.on{display:flex}
-.vv-csheet{background:#0d0d1a;border-top-left-radius:24px;border-top-right-radius:24px;width:100%;max-width:480px;max-height:86vh;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.1);border-bottom:none}
-.vv-chdr{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center}
-.vv-chdr h3{margin:0;font-size:15px;color:#fcd34d;display:flex;align-items:center;gap:8px}
-.vv-clist{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px;min-height:180px}
-.vv-citem{display:flex;gap:10px;padding:10px;border-radius:14px;background:rgba(19,19,40,.65);border:1px solid rgba(255,255,255,.06)}
-.vv-cav{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#ec4899);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff;flex-shrink:0;overflow:hidden}
-.vv-cav img{width:100%;height:100%;object-fit:cover}
-.vv-cbody{flex:1;min-width:0}
-.vv-cname{font-size:12.5px;font-weight:700;color:#818cf8;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px}
-.vv-ctime{font-size:10px;color:#6b6b8a;margin-left:auto}
-.vv-ctext{font-size:13px;color:#d6d8eb;line-height:1.5;word-break:break-word;margin-bottom:6px;font-family:'Hind Siliguri',sans-serif}
-.vv-cacts{display:flex;align-items:center;gap:10px}
-.vv-clike{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);color:#8a8fa8;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;display:inline-flex;align-items:center;gap:4px}
-.vv-clike.liked{background:rgba(244,63,94,.18);border-color:rgba(244,63,94,.5);color:#fb7185}
-.vv-cdel{background:none;color:#8a8fa8;font-size:11px;padding:4px 7px;font-weight:700}
-.vv-areply{background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:10px;padding:7px 10px;margin:5px 0;font-size:12px;color:#fde68a}
-.vv-cinbar{padding:12px 14px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.08);display:flex;gap:8px;align-items:center}
-.vv-cinput{flex:1;padding:11px 14px!important;border-radius:999px!important;background:#131328!important;border:1px solid rgba(255,255,255,.1)!important;color:#fff!important;font-size:13px!important;margin:0!important}
-.vv-csend{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.vv-ov{position:fixed;inset:0;background:rgba(6,6,13,.96);backdrop-filter:blur(8px);z-index:110;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
-.vv-ov.on{display:flex}
-.vv-lcont{position:relative;width:86px;height:86px;margin-bottom:18px}
-.vv-lring2{position:absolute;inset:0;border-radius:50%;border:3px solid transparent;border-top-color:#6366f1;animation:spin 1s linear infinite}
-.vv-lring2:nth-child(2){inset:9px;border-top-color:transparent;border-right-color:#f43f5e;animation:spin 1.5s linear infinite reverse}
-.vv-lring2:nth-child(3){inset:18px;border-top-color:transparent;border-bottom-color:#fbbf24;animation:spin 2s linear infinite}
-.vv-lcont.ok .vv-lring2{border-color:#10b981!important}
-.vv-lcont.err .vv-lring2{border-color:#ef4444!important;opacity:.35;animation-play-state:paused}
-.vv-lico{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fbbf24;font-size:24px}
-.vv-lcont.ok .vv-lico{color:#10b981}.vv-lcont.err .vv-lico{color:#ef4444}
-.vv-ltxt{color:#fff;font-size:17px;font-weight:800;margin-bottom:6px}
-.vv-ltxt.ok{color:#10b981}.vv-ltxt.err{color:#ef4444}
-.vv-lsub{color:#8a8fa8;font-size:13px;font-family:'Hind Siliguri',sans-serif;margin-bottom:14px}
-.vv-oacts{display:none;flex-direction:column;gap:10px;width:100%;max-width:260px}.vv-oacts.on{display:flex}
-.vv-obtn{padding:12px 20px;border-radius:999px;font-size:13.5px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
-.vv-obtn.r{background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff}
-.vv-obtn.c{background:rgba(255,255,255,.1);color:#cbd5e1;border:1px solid rgba(255,255,255,.12)}
-.vv-single{position:fixed;inset:0;background:#06060d;z-index:90;overflow-y:auto;padding:16px 14px 90px;display:none}
-.vv-single.on{display:block}
-.vv-back{background:#131328;color:#fff;border:1px solid rgba(255,255,255,.12);padding:10px 18px;border-radius:999px;margin-bottom:14px;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
 </style>
 <script src="https://sad.adsgram.ai/js/sad.min.js"></script>
 </head>
@@ -600,8 +497,7 @@ function add(n){if(FBM)return;if(n>0)pop(n);S.bal=Math.round((S.bal+n)*100)/100;
 function head(i,t,s){return '<div class="phead"><i>'+i+'</i><div><b>'+t+'</b><span>'+s+'</span></div></div>'}
 function pair(a,b,c,d){return '<div class="two"><div class="mini"><small>'+a+'</small><b>'+b+'</b></div><div class="mini"><small>'+c+'</small><b>'+d+'</b></div></div>'}
 function row(i,bg,t,s,fn){return '<button class="row" onclick="'+fn+'"><i style="background:'+bg+';color:'+(RC[bg]||'var(--g2)')+'">'+i+'</i><div><b>'+t+'</b><span>'+s+'</span></div><em>›</em></button>'}
-var FEAT={friends:0,likes:0,comments:0}; /* খরচ কমাতে বন্ধ। আবার চালু করতে ০ কে ১ করুন */
-(function(){var c='';if(!FEAT.likes)c+='.vv-hbtn,.vv-sbtn:not(.cm){display:none!important}';if(!FEAT.comments)c+='.vv-sbar-c{display:none!important}';if(!FEAT.likes&&!FEAT.comments)c+='.vv-sbar{display:none!important}';if(c){var st=document.createElement('style');st.textContent=c;document.head.appendChild(st)}})();
+var FEAT={friends:0}; /* ফ্রেন্ড/চ্যাট বন্ধ। আবার চালু করতে ০ কে ১ করুন */
 var TILES=[['ads','💵','Earn Ads','#fde2df'],['social','✨','Social Task','#fdf0c9'],['tg','✈️','Tg Task','#d9f5e7'],['visit','🔗','Visit Task','#dcecfb'],['daily','⚡','Daily Bonus','#dde6fd'],['promo','🎟️','Promo Code','#fde0e0'],['lead','🏆','Leaderboard','#eadcfb'],['support','🎧','Support','#d6f3f1']];
 var TG=[['Community Group','0.10'],['Updates Channel','0.10']];
 var SOC=[['Visit partner website','Web Task',0.05],['Watch intro video','YouTube Task',0.05]];
@@ -900,7 +796,7 @@ function fbInit(){try{
   })
 }catch(e){CONN="sdk";paintConn()}}
 function connBanner(){if(CONN==="ok")return"";return "<div class='card' style='background:#3a1f1f;border:1px solid #7a3a3a'><b style='color:#ffb4b4'>\u26a0\ufe0f Demo mode \u2014 not connected</b><p style='color:#ffd8d8;margin:8px 0 0;font-size:12px;line-height:1.6'>"+esc(connMsg())+"</p></div>"}
-function paintConn(){if(["home","team","lead","proof","vipvideo"].indexOf(cur)>=0)draw()}
+function paintConn(){if(["home","team","lead","proof"].indexOf(cur)>=0)draw()}
 
 function frSync(){var m={};FRo.forEach(function(r){if(r.status=="pending")m[r.to]="sent";else if(r.status=="accepted")m[r.to]="friend"});FRi.forEach(function(r){if(r.status=="pending"&&m[r.from]!="friend")m[r.from]="recv";else if(r.status=="accepted")m[r.from]="friend"});S.fr=m;save();refresh()}
 function chSync(s){FCH={};s.forEach(function(d){var x=d.data(),o=(x.members||[]).filter(function(m){return m!==ME.id})[0],t=tms(x.ts);if(!o)return;FCH[o]=x;if(x.lastFrom!==ME.id&&t>FBSTART&&t>(fbSeen[o]||0)&&!(cur=="dm"&&dmid==o)&&S.fr[o]=="friend")toast("New message from "+UU(o).n,1);fbSeen[o]=Math.max(fbSeen[o]||0,t)})}
@@ -1031,7 +927,7 @@ col("banners").onSnapshot(function(s){FBN=actv(lst(s)).sort(function(a,b){return
 col("ads").onSnapshot(function(s){FAD=actv(lst(s));FAD_OK=1;if(cur=="ads")draw()},fberr);
 col("settings").doc("ai").onSnapshot(function(d){var x=d&&d.data?d.data():null;window.AI_REMOTE=(x&&Array.isArray(x.providers))?x.providers:[]},function(){});
 col("tasks").onSnapshot(function(s){FT=actv(lst(s));if(["social","tg","visit"].indexOf(cur)>=0)draw()},fberr);
-col("settings").doc("app").onSnapshot(function(d){FS=d.data()||{};FS_OK=1;if(FBM&&ME.id)REF='https://t.me/'+(/^[A-Za-z0-9_]{4,40}$/.test(FS.botUsername||'')?FS.botUsername:'bubblequest_bot')+'?start='+ME.id;KBX=String(FS.kb||'').split(/\n+/).map(function(x){return x.trim()}).filter(function(x){return x.length>8}).map(function(x){return{q:x,a:x}});if(+FS.minWithdraw>0)MIN_W=+FS.minWithdraw;if(+FS.adWait>0)CFG.adWait=+FS.adWait;if(+FS.adTarget>0)CFG.adTarget=+FS.adTarget;if(+FS.adHourly>0)CFG.adHourly=+FS.adHourly;if(FS.ref!=null&&+FS.ref>=0)CFG.ref=+FS.ref;if(FS.hours)CFG.hours=FS.hours;if(FS.news)CFG.news=FS.news;var tc=tgReset();if(cur=="wallet")keep();else if(["daily","chan","grp","refer","vipvideo"].indexOf(cur)>=0||(tc&&["home","ads"].indexOf(cur)>=0))draw()},fberr);
+col("settings").doc("app").onSnapshot(function(d){FS=d.data()||{};FS_OK=1;if(FBM&&ME.id)REF='https://t.me/'+(/^[A-Za-z0-9_]{4,40}$/.test(FS.botUsername||'')?FS.botUsername:'bubblequest_bot')+'?start='+ME.id;KBX=String(FS.kb||'').split(/\n+/).map(function(x){return x.trim()}).filter(function(x){return x.length>8}).map(function(x){return{q:x,a:x}});if(+FS.minWithdraw>0)MIN_W=+FS.minWithdraw;if(+FS.adWait>0)CFG.adWait=+FS.adWait;if(+FS.adTarget>0)CFG.adTarget=+FS.adTarget;if(+FS.adHourly>0)CFG.adHourly=+FS.adHourly;if(FS.ref!=null&&+FS.ref>=0)CFG.ref=+FS.ref;if(FS.hours)CFG.hours=FS.hours;if(FS.news)CFG.news=FS.news;var tc=tgReset();if(cur=="wallet")keep();else if(["daily","chan","grp","refer"].indexOf(cur)>=0||(tc&&["home","ads"].indexOf(cur)>=0))draw()},fberr);
 [["taskDone",function(a){FTD=a},["social","tg","visit"]],["adViews",function(a){FAV=a},["ads"]],["bonuses",function(a){FBO=a},["daily"]],["promoUse",function(a){FPU=a},[]],["gameWins",function(a){FGW=a},["game"]],["refBonuses",function(a){S.refs=a.length;FRB=a.map(function(x){return{reward:+x.amount||0,name:x.name||"Member",ts:x.ts}}).sort(function(p,q){return tms(q.ts)-tms(p.ts)})},["refer","home","team"]],["adjustments",function(a){FAJ=a.map(function(x){return{reward:+x.amount||0}})},[]]].forEach(function(c){col(c[0]).where("uid","==",ME.id).onSnapshot(function(s){c[1](lst(s));recalc();if(c[2].indexOf(cur)>=0)draw()},c[0]==="gameWins"?function(){}:fberr)})}function BNH(){if(!(FBM&&FBN.length))return BN3;var s=FBN.map(function(b,i){var u=safeUrl(b.img),th=/^(green|blue|amber|pink)$/.test(b.theme)?b.theme:"green";return "<button class='ban bz th-"+th+(u?" img":"")+"' onclick='bnl("+i+")'"+(u?" style=\"--bi:url('"+esc(encodeURI(u).replace(/'/g,"%27").replace(/\(/g,"%28").replace(/\)/g,"%29"))+"')\"":"")+"><b>"+esc(b.title||"")+"</b><span>"+esc(b.text||"")+"</span>"+(safeUrl(b.link)?"<em>Open</em>":"")+"</button>"}).join("");return "<div class='car'><div class='trk' id='trk'>"+s+"</div><div class='dots' id='dots'>"+FBN.map(function(x,i){return "<i"+(i?"":" class='on'")+"></i>"}).join("")+"</div></div>"}
 function bnl(i){var b=FBN[i];if(b)openU(b.link)}
 function runTimer(t,secs,done){if($("tmr"))return;var o=document.createElement("div");o.id="tmr";o.className="cl";o.style.zIndex=80;o.innerHTML="<h2>"+esc(t)+"</h2><p id='tc' style='font-size:52px;font-weight:800'>"+secs+"</p><p>Keep this screen open until the timer ends</p><div class='clc'><div class='cw'><button class='cbn end' id='tx' style='font-size:28px'>&times;</button><span>Cancel</span></div></div>";document.body.appendChild(o);var n=secs,iv=setInterval(function(){n--;var e=$("tc");if(e)e.textContent=n;if(n<=0){clearInterval(iv);o.remove();done()}},1000);o.querySelector("#tx").onclick=function(){clearInterval(iv);o.remove()}}
@@ -1391,7 +1287,7 @@ next()}
 
 /* ===== Auto ads: App Open + প্রথম ক্লিকে Ad (admin controlled) ===== */
 var FAD_OK=0,FS_OK=0,AO_DONE=0,BTN_SEEN={};
-var BTN_SKIP=/^\s*(fbWatch2|fbWatch|gStart|gClaim|gQuit|gMenu|gFsOpen|mc|callStart|mrec\w*|dsend|mtray|mzoom|mtap|qs|sm|clr|cp|fsCopy|igCopy|gmCopy|openBot|vvWatchAd|vvCopyLink|vvToggleLike|vvOpenComment|vvCloseComment|vvSubmitComment|vvDelComment|vvToggleCommentLike|vvOpenSingle|vvCloseSingle|vvNav|vvSetFilter|vvRetryAd|vvCancelAd)\(/;
+var BTN_SKIP=/^\s*(fbWatch2|fbWatch|gStart|gClaim|gQuit|gMenu|gFsOpen|mc|callStart|mrec\w*|dsend|mtray|mzoom|mtap|qs|sm|clr|cp|fsCopy|igCopy|gmCopy|openBot)\(/;
 function appOpenAd(){var tries=0,iv=setInterval(function(){tries++;if(AO_DONE||tries>60){clearInterval(iv);return}
 if(!(FBM&&FS_OK&&FAD_OK))return;if(AD_BUSY||$("sp"))return;clearInterval(iv);AO_DONE=1;
 if(FS.appOpenAd===false)return;if(!adNets("app_open").length)return;gAd(function(){},"app_open")},500)}
@@ -1428,7 +1324,7 @@ function tgLink(){
       if(tp&&ME.photo!==tp){ME.photo=tp;S.photo=tp;changed=true}
       var tun=/^[A-Za-z0-9_]{3,40}$/.test(String(tu.username||""))?tu.username:"";
       if(tun&&ME.u!==tun){ME.u=tun;S.tu=tun;changed=true}
-      if(changed){save();if(cur=="profile"||cur=="home"||cur=="vipvideo")draw();fdb.collection("users").doc(ME.id).set({name:ME.n,photo:ME.photo||"",username:ME.u||""},{merge:true}).catch(function(){})}
+      if(changed){save();if(cur=="profile"||cur=="home"||false)draw();fdb.collection("users").doc(ME.id).set({name:ME.n,photo:ME.photo||"",username:ME.u||""},{merge:true}).catch(function(){})}
     }
     fdb.collection("tgReq").doc(ME.id).set({initData:String(w.initData).slice(0,4000),ts:TS()}).catch(function(){});
     try{if(!localStorage.getItem("tgw")&&w.requestWriteAccess)w.requestWriteAccess(function(){try{localStorage.setItem("tgw","1")}catch(e){}})}catch(e){}
@@ -1663,350 +1559,6 @@ function jgStart(){fdb.collection("settings").doc("join").onSnapshot(function(d)
 document.addEventListener("visibilitychange",function(){if(document.hidden)return;try{if(JG.on&&JG.clicked&&!JG.busy&&JG.cfg&&JG.cfg.verify!==false){JG.clicked=0;jgVerify(false)}else jgTick()}catch(e){}});
 setInterval(function(){try{if(JG.cfg)jgTick()}catch(e){}},300000);
 
-/* ===== VIP VIRAL VIDEO (Powered by Tech BD Income Firebase & Admin Ad Networks) ===== */
-TILES.push(['vipvideo','<svg viewBox="0 0 24 24"><defs><linearGradient id="vvg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset=".5" stop-color="#ec4899"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs><rect x="2.5" y="4.5" width="19" height="15" rx="3.5" fill="url(#vvg)"/><path d="M10 8.8l6 3.2-6 3.2z" fill="#fff"/></svg>','VIP VIRAL VIDEO','#f3e0ff']);
-
-var VV={tab:"home",cat:"all",q:"",videos:[],filters:[],links:[],likes:{},myLikes:{},comments:[],cLikes:{},myCLikes:{},activeVid:null,singleId:null,pendingId:null,session:null,busy:0,started:0,cmUnsub:null,ownerId:"8404401644"};
-function vvKey(k){return "vv_"+(ME.id||"u")+"_"+k}
-function vvLoadLocal(){
-  try{VV.myLikes=JSON.parse(localStorage.getItem(vvKey("likes"))||"{}")}catch(e){VV.myLikes={}}
-  try{VV.myCLikes=JSON.parse(localStorage.getItem(vvKey("clikes"))||"{}")}catch(e){VV.myCLikes={}}
-}
-function vvSaveLikes(){
-  try{localStorage.setItem(vvKey("likes"),JSON.stringify(VV.myLikes))}catch(e){}
-  try{var w=window.Telegram&&Telegram.WebApp;if(w&&w.CloudStorage)w.CloudStorage.setItem("vv_likes",JSON.stringify(Object.keys(VV.myLikes)))}catch(e){}
-}
-function vvSaveCLikes(){
-  try{localStorage.setItem(vvKey("clikes"),JSON.stringify(VV.myCLikes))}catch(e){}
-  try{var w=window.Telegram&&Telegram.WebApp;if(w&&w.CloudStorage)w.CloudStorage.setItem("vv_clikes",JSON.stringify(Object.keys(VV.myCLikes)))}catch(e){}
-}
-var VV_LOCK_MS=10*60*1000;
-function vvLockLeft(id){try{var t=parseInt(localStorage.getItem(vvKey("t_"+id))||"0",10)||0;if(!t)return 0;var left=VV_LOCK_MS-(Date.now()-t);return left>0?left:0}catch(e){return 0}}
-function vvFmtLeft(ms){var s=Math.max(0,Math.ceil(ms/1000));return p2(Math.floor(s/60))+":"+p2(s%60)}
-function vvGetProg(id){try{var t=parseInt(localStorage.getItem(vvKey("t_"+id))||"0",10)||0;if(t>0&&Date.now()-t>=VV_LOCK_MS){localStorage.removeItem(vvKey("p_"+id));localStorage.removeItem(vvKey("t_"+id));return 0}return parseInt(localStorage.getItem(vvKey("p_"+id))||"0",10)||0}catch(e){return 0}}
-function vvSetProg(id,v,req){try{if(v<=0){localStorage.removeItem(vvKey("p_"+id));localStorage.removeItem(vvKey("t_"+id));return}localStorage.setItem(vvKey("p_"+id),String(v));if(req&&v>=req)localStorage.setItem(vvKey("t_"+id),String(Date.now()))}catch(e){}}
-function vvGetDaily(){try{var d=JSON.parse(localStorage.getItem(vvKey("daily"))||"{}");return d.d===dayNow()?(+d.n||0):0}catch(e){return 0}}
-function vvIncDaily(){try{localStorage.setItem(vvKey("daily"),JSON.stringify({d:dayNow(),n:vvGetDaily()+1}))}catch(e){}}
-function vvIsOwner(){var u=tgUser();return String(u.id||"")===VV.ownerId||String(ME.id||"")===VV.ownerId}
-function vvAgo(ms){if(!ms)return "just now";var s=Math.floor((Date.now()-ms)/1000);if(s<60)return "just now";var m=Math.floor(s/60);if(m<60)return m+"m ago";var h=Math.floor(m/60);if(h<24)return h+"h ago";var d=Math.floor(h/24);return d<7?d+"d ago":Math.floor(d/7)+"w ago"}
-function vvDeepLink(){
-  var id=null,h=location.hash||"",q=location.search||"";
-  var m=h.match(/video=([^&]+)/)||h.match(/file=([^&]+)/);if(m)id=m[1];
-  if(!id){try{var sp=window.Telegram&&Telegram.WebApp&&Telegram.WebApp.initDataUnsafe&&Telegram.WebApp.initDataUnsafe.start_param;if(sp&&/^video_/.test(sp))id=sp.replace(/^video_/,"")}catch(e){}}
-  if(!id){try{var p=new URLSearchParams(q),f=p.get("file")||p.get("video");if(f)id=f.replace(/^video_/,"")}catch(e){}}
-  if(id){VV.pendingId=id.replace(/^-/,"");if(cur!=="vipvideo"){cur="vipvideo";draw()}}
-}
-function vvStats(){
-  var tot=VV.videos.length,lk=Object.keys(VV.myLikes).filter(function(k){return VV.myLikes[k]}).length,un=0;
-  VV.videos.forEach(function(v){if(vvGetProg(v.id)>=(+v.ad_watches_required||1))un++});
-  return {tot:tot,lk:lk,un:un};
-}
-function vvAdminNetLabel(){
-  var ns=adNets("vip_video");if(!ns.length)ns=adNets("game_before");if(!ns.length)ns=adNets("earn");
-  if(!ns.length)return "Admin Ads";
-  var n=ns[0];return n.title||(n.net==="adsgram"?"Adsgram":n.net==="taddy"?"Taddy Ads":"Sponsor Ad");
-}
-function vvCardHtml(v){
-  var lk=!!VV.myLikes[v.id],lcnt=+(VV.likes[v.id]||0),cnt=vvGetProg(v.id),req=Math.max(1,+v.ad_watches_required||1),un=cnt>=req,vw=+(v.view_count||0),prem=v.premium===true||req>1;
-  if(un){try{if(!localStorage.getItem(vvKey("t_"+v.id)))localStorage.setItem(vvKey("t_"+v.id),String(Date.now()))}catch(e){}}
-  var leftMs=un?vvLockLeft(v.id):0;
-  var netLbl=vvAdminNetLabel(),img=safeUrl(v.image_url)||"https://via.placeholder.com/400x225/1a1a2e/6366f1?text=VIP+VIRAL+VIDEOS";
-  return "<div class='vv-card'><div class='vv-media'><img src='"+esc(img)+"' loading='lazy' onerror=\"this.src='https://via.placeholder.com/400x225/1a1a2e/6366f1?text=VIP+VIDEO'\">"+(prem?"<div class='vv-ptag'><i class='fas fa-crown'></i> PREMIUM</div>":"")+"<div class='vv-nbadge'><i class='fas fa-bullhorn'></i> "+esc(netLbl)+"</div><button class='vv-hbtn' onclick='event.stopPropagation();vvToggleLike("+Q(v.id)+")'><i class='"+(lk?"fas":"far")+" fa-heart' style='color:"+(lk?"#f43f5e":"#fff")+"'></i></button></div>"
-  +"<div class='vv-meta'><div class='vv-mhdr'><h3>"+esc(v.name||"VIP Video")+"</h3><div class='vv-vcnt'><i class='fas fa-eye'></i> "+vw+"</div></div>"
-  +"<div class='vv-acts'><button class='vv-ubtn"+(un?" done":"")+"' onclick='vvWatchAd("+Q(v.id)+","+req+")'>"+(un?"<i class='fas fa-download'></i> DOWNLOAD <span class='vv-cd' data-vid='"+esc(v.id)+"'>("+(leftMs?vvFmtLeft(leftMs):"10:00")+")</span>":"<i class='fas fa-play'></i> WATCH AD ("+cnt+"/"+req+")")+"</button><button class='vv-lbtn' onclick='vvCopyLink("+Q(v.id)+")'><i class='fas fa-share-nodes'></i></button></div></div>"
-  +"<div class='vv-sbar'><button class='vv-sbtn"+(lk?" liked":"")+"' onclick='vvToggleLike("+Q(v.id)+")'><i class='"+(lk?"fas":"far")+" fa-heart'></i><span>Like</span><span class='vv-scnt'>"+lcnt+"</span></button><button class='vv-sbar-c vv-sbtn cm' onclick='vvOpenComment("+Q(v.id)+")'><i class='fas fa-comment-dots'></i><span>Comment</span></button></div></div>";
-}
-function vvListHtml(){
-  var q=(VV.q||"").toLowerCase(),list=VV.videos.filter(function(v){
-    return String(v.name||"").toLowerCase().indexOf(q)>=0 && (VV.cat==="all"||v.category===VV.cat);
-  });
-  if(!list.length)return "<div class='empty'><i class='fas fa-film' style='font-size:34px;display:block;margin-bottom:8px'></i>কোনো ভিডিও পাওয়া যায়নি</div>";
-  return list.map(vvCardHtml).join("");
-}
-function vvRenderCards(){
-  var e=$("vvCards"),s=$("vvStats");
-  if(e)e.innerHTML=vvListHtml();
-  if(s){var st=vvStats();s.innerHTML="<div class='vv-stat'><i class='fas fa-film'></i><div class='vv-sval'>"+st.tot+"</div><div class='vv-slbl'>মোট ভিডিও</div></div><div class='vv-stat'><i class='fas fa-heart'></i><div class='vv-sval'>"+st.lk+"</div><div class='vv-slbl'>পছন্দের</div></div><div class='vv-stat'><i class='fas fa-unlock'></i><div class='vv-sval'>"+st.un+"</div><div class='vv-slbl'>আনলকড</div></div>"}
-}
-function vvSetFilter(id){VV.cat=id;draw()}
-function vvNav(t){VV.tab=t;draw()}
-V.vipvideo=function(){
-  vvLoadLocal();
-  var st=vvStats(),pn=ME.n||NAME,pu=(TL&&TL.photo)||ME.photo||"";
-  var back="<button class='sm' style='width:auto;padding:9px 16px;margin-bottom:12px' onclick='go(\"home\")'>\u2190 Back</button>";
-  var hdr="<div class='vv-hdr'><div class='vv-hglow'></div><div class='vv-logo-w'><div class='vv-lring'></div><img class='vv-limg' src='https://i.ibb.co/5Wjt5hqL/6b360f0e6559.jpg' alt='VIP' onerror=\"this.src='https://via.placeholder.com/80/fbbf24/1a1a1a?text=VIP'\"></div><h2 class='vv-title'>VIP VIRAL VIDEOS 💋</h2><div class='vv-sub'>Premium Exclusive Videos</div><div class='vv-ubadge'>"+(pu?"<img src='"+esc(pu)+"' alt='' onerror='this.remove()'>":"<span class='vv-uav'>"+esc((pn[0]||"U").toUpperCase())+"</span>")+"<span>"+esc(pn)+"</span>"+(vvIsOwner()?"<span>👑</span>":"")+"</div></div>";
-  var tabs="<div class='vv-tabs'><button class='vv-tab"+(VV.tab==="home"?" on":"")+"' onclick='vvNav(\"home\")'><i class='fas fa-house'></i><span>হোম</span></button><button class='vv-tab"+(VV.tab==="liked"?" on":"")+"' onclick='vvNav(\"liked\")'><i class='fas fa-heart'></i><span>পছন্দ</span></button><button class='vv-tab"+(VV.tab==="tut"?" on":"")+"' onclick='vvNav(\"tut\")'><i class='fas fa-book-open'></i><span>টিউটোরিয়াল</span></button><button class='vv-tab"+(VV.tab==="links"?" on":"")+"' onclick='vvNav(\"links\")'><i class='fas fa-link'></i><span>লিংক</span></button></div>";
-  var body="";
-  if(VV.tab==="home"){
-    var catCnt=function(c){return c==="all"?VV.videos.length:VV.videos.filter(function(v){return v.category===c}).length};
-    var fhtml="<button class='vv-fbtn"+(VV.cat==="all"?" on":"")+"' onclick='vvSetFilter(\"all\")'>All <span class='vv-fbadge'>"+catCnt("all")+"</span></button>"+VV.filters.map(function(f){return "<button class='vv-fbtn"+(VV.cat===f.id?" on":"")+"' onclick='vvSetFilter("+Q(f.id)+")'>"+esc(f.name)+" <span class='vv-fbadge'>"+catCnt(f.id)+"</span></button>"}).join("");
-    body="<div id='vvStats' class='vv-stats'><div class='vv-stat'><i class='fas fa-film'></i><div class='vv-sval'>"+st.tot+"</div><div class='vv-slbl'>মোট ভিডিও</div></div><div class='vv-stat'><i class='fas fa-heart'></i><div class='vv-sval'>"+st.lk+"</div><div class='vv-slbl'>পছন্দের</div></div><div class='vv-stat'><i class='fas fa-unlock'></i><div class='vv-sval'>"+st.un+"</div><div class='vv-slbl'>আনলকড</div></div></div>"
-    +"<div class='vv-srch'><input id='vvSearch' class='vv-sinput' placeholder='ভিডিও খুঁজুন...' value='"+esc(VV.q)+"' oninput='VV.q=this.value;vvRenderCards()'><div class='vv-sico'><i class='fas fa-search'></i></div></div>"
-    +"<div class='vv-fscr'>"+fhtml+"</div><div id='vvCards' class='vv-cards'>"+vvListHtml()+"</div>";
-  }else if(VV.tab==="liked"){
-    var lkList=VV.videos.filter(function(v){return !!VV.myLikes[v.id]});
-    body="<div class='lbl' style='margin:4px 4px 10px'>পছন্দের ভিডিও ("+lkList.length+")</div><div class='vv-cards'>"+(lkList.length?lkList.map(vvCardHtml).join(""):"<div class='empty'>পছন্দের ভিডিও নেই</div>")+"</div>";
-  }else if(VV.tab==="tut"){
-    var tu=safeUrl(FS&&FS.vipTutorialUrl);
-    body="<div class='vv-ibox'>"+(tu?"<div style='width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;margin-bottom:16px;overflow:hidden'><iframe src='"+esc(tu)+"' style='width:100%;height:100%;border:0' allowfullscreen></iframe></div>":"")
-    +"<div class='vv-step'><div class='vv-snum'>১</div><div class='vv-stext'>WATCH AD বাটনে ক্লিক করুন।</div></div>"
-    +"<div class='vv-step'><div class='vv-snum'>২</div><div class='vv-stext'>একটি অ্যাড আসবে, সম্পূর্ণভাবে দেখুন।</div></div>"
-    +"<div class='vv-step'><div class='vv-snum'>৩</div><div class='vv-stext'>৫ সেকেন্ড অপেক্ষা করলে progress বাড়বে।</div></div>"
-    +"<div class='vv-step'><div class='vv-snum'>৪</div><div class='vv-stext'>অ্যাড না আসলে unlock হবে না — আবার চেষ্টা করুন।</div></div></div>";
-  }else{
-    body="<div class='vv-cards'>"+(VV.links.length?VV.links.map(function(l){var u=safeUrl(l.url)||"#";return "<div class='vv-card' style='padding:14px;display:flex;align-items:center;gap:12px'><div style='width:42px;height:42px;border-radius:12px;background:rgba(99,102,241,.16);display:flex;align-items:center;justify-content:center;color:#818cf8;flex-shrink:0'><i class='fas fa-link'></i></div><div style='flex:1;min-width:0'><b style='font-size:14px'>"+esc(l.title||"Link")+"</b></div><a href='"+esc(u)+"' target='_blank' rel='noopener' style='background:linear-gradient(135deg,#6366f1,#ec4899);color:#fff;padding:8px 18px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:700'>Open</a></div>"}).join(""):"<div class='empty'>কোনো লিংক নেই</div>")+"</div>";
-  }
-  return "<div class='vv-wrap'>"+back+connBanner()+hdr+tabs+body+"</div>";
-};
-
-function vvToggleLike(vid){
-  vvLoadLocal();
-  var liked=!!VV.myLikes[vid],docId=vid+"_"+ME.id;
-  if(liked){
-    delete VV.myLikes[vid];VV.likes[vid]=Math.max(0,(VV.likes[vid]||1)-1);
-    vvSaveLikes();
-    if(FBM)col("vipVideoLikes").doc(docId).delete().catch(function(){});
-    toast("লাইক সরানো হয়েছে");
-  }else{
-    VV.myLikes[vid]=1;VV.likes[vid]=(VV.likes[vid]||0)+1;
-    vvSaveLikes();
-    if(FBM)col("vipVideoLikes").doc(docId).set({videoId:vid,uid:ME.id,name:String(ME.n||"User").slice(0,40),username:ME.u||"",photo_url:ME.photo||"",ts:TS()}).catch(function(){});
-    toast("❤️ লাইক করা হয়েছে!",1);
-  }
-  if(VV.singleId===vid)vvDrawSingle(vid);
-  else if(cur==="vipvideo"){if(VV.tab==="liked")draw();else vvRenderCards()}
-}
-function vvCopyLink(id){
-  var bot=(FBM&&FS&&/^[A-Za-z0-9_]{4,40}$/.test(FS.botUsername||""))?FS.botUsername:"bubblequest_bot";
-  var link="https://t.me/"+bot+"?start=video_"+String(id).replace(/^-/,"");
-  var ok=function(){toast("🔗 Link Copied!",1)};
-  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(link).then(ok,function(){toast("Copy failed")});return}}catch(e){}
-  try{var x=document.createElement("textarea");x.value=link;x.style.cssText="position:fixed;opacity:0";document.body.appendChild(x);x.focus();x.select();if(document.execCommand("copy"))ok();else toast("Copy failed");document.body.removeChild(x)}catch(e){toast("Copy failed")}
-}
-function vvEnsureModals(){
-  if(!$("vvCm")){
-    var m=document.createElement("div");m.id="vvCm";m.className="vv-cmodal";
-    m.innerHTML="<div class='vv-csheet'><div class='vv-chdr'><h3><i class='fas fa-comments'></i> কমেন্ট <span class='vv-scnt' id='vvCmCnt'>0</span></h3><button class='vv-lbtn' style='width:34px;height:34px;border-radius:50%' onclick='vvCloseComment()'><i class='fas fa-times'></i></button></div><div id='vvCmList' class='vv-clist'></div><div class='vv-cinbar'><input id='vvCmIn' class='vv-cinput' placeholder='কমেন্ট লিখুন...' maxlength='300' onkeydown='if(event.keyCode==13)vvSubmitComment()'><button id='vvCmBtn' class='vv-csend' onclick='vvSubmitComment()'><i class='fas fa-paper-plane'></i></button></div></div>";
-    m.onclick=function(e){if(e.target===m)vvCloseComment()};
-    document.body.appendChild(m);
-  }
-  if(!$("vvOv")){
-    var o=document.createElement("div");o.id="vvOv";o.className="vv-ov";
-    o.innerHTML="<div id='vvLcont' class='vv-lcont'><div class='vv-lring2'></div><div class='vv-lring2'></div><div class='vv-lring2'></div><div id='vvLico' class='vv-lico'><i class='fas fa-crown'></i></div></div><div id='vvLtxt' class='vv-ltxt'>Processing...</div><div id='vvLsub' class='vv-lsub'>Please wait...</div><div id='vvOacts' class='vv-oacts'><button class='vv-obtn r' onclick='vvRetryAd()'><i class='fas fa-redo'></i> আবার চেষ্টা করুন</button><button class='vv-obtn c' onclick='vvCancelAd()'><i class='fas fa-times'></i> বাতিল করুন</button></div>";
-    document.body.appendChild(o);
-  }
-}
-function vvLoadCLikes(ids){window._clF=window._clF||{};var need=[];ids.forEach(function(id){if(id&&!window._clF[id]){window._clF[id]=1;need.push(id)}});
-  for(var i=0;i<need.length;i+=30){(function(ch){col("vipCommentLikes").where("commentId","in",ch).get().then(function(s){var mp={},mine={};
-    s.forEach(function(d){var x=d.data();if(!x||!x.commentId)return;mp[x.commentId]=(mp[x.commentId]||0)+1;if(x.uid===ME.id)mine[x.commentId]=1});
-    ch.forEach(function(id){VV.cLikes[id]=Math.max(mp[id]||0,VV.cLikes[id]||0)});VV.myCLikes=Object.assign({},VV.myCLikes,mine);vvSaveCLikes();if(VV.activeVid)vvRenderComments()}).catch(function(){})})(need.slice(i,i+30))}}
-function vvOpenComment(vid){
-  vvEnsureModals();VV.activeVid=vid;
-  $("vvCm").classList.add("on");
-  if(VV.cmUnsub){try{VV.cmUnsub()}catch(e){}VV.cmUnsub=null}
-  if(!FBM){$("vvCmList").innerHTML="<div class='empty'>কমেন্ট দেখতে সার্ভারে কানেক্ট করুন</div>";return}
-  $("vvCmList").innerHTML="<div class='empty'>কমেন্ট লোড হচ্ছে...</div>";
-  VV.cmUnsub=col("vipComments").where("videoId","==",vid).onSnapshot(function(s){
-    VV.comments=lst(s).sort(function(a,b){return (+b.created_at||tms(b.ts))-(+a.created_at||tms(a.ts))});
-    if($("vvCmCnt"))$("vvCmCnt").textContent=VV.comments.length;vvLoadCLikes(VV.comments.map(function(c){return c.id}));
-    vvRenderComments();
-  },function(){$("vvCmList").innerHTML="<div class='empty'>কমেন্ট লোড করা যায়নি</div>"});
-}
-function vvCloseComment(){
-  if($("vvCm"))$("vvCm").classList.remove("on");
-  VV.activeVid=null;
-  if(VV.cmUnsub){try{VV.cmUnsub()}catch(e){}VV.cmUnsub=null}
-}
-function vvRenderComments(){
-  var box=$("vvCmList");if(!box)return;
-  if(!VV.comments.length){box.innerHTML="<div class='empty'>এখনো কোনো কমেন্ট নেই<br>প্রথম কমেন্ট করুন!</div>";return}
-  box.innerHTML=VV.comments.map(function(c){
-    var mine=c.uid===ME.id,av=safeUrl(c.photo_url),ini=esc((c.user_name||"U").charAt(0).toUpperCase());
-    var clk=!!VV.myCLikes[c.id],clcnt=+(VV.cLikes[c.id]||0);
-    return "<div class='vv-citem'><div class='vv-cav'>"+(av?"<img src='"+esc(av)+"' onerror=\"this.style.display='none';this.parentNode.textContent='"+ini+"'\">":ini)+"</div><div class='vv-cbody'><div class='vv-cname'><span>"+esc(c.user_name||"User")+"</span>"+(c.is_owner?"<span class='vv-ptag' style='position:static;padding:2px 6px'>👑 OWNER</span>":"")+"<span class='vv-ctime'>"+vvAgo(+c.created_at||tms(c.ts))+"</span></div><div class='vv-ctext'>"+esc(c.text||"")+"</div>"+(c.admin_reply?"<div class='vv-areply'><b>👑 Admin Reply:</b> "+esc(c.admin_reply)+"</div>":"")+"<div class='vv-cacts'><button class='vv-clike"+(clk?" liked":"")+"' onclick='vvToggleCommentLike("+Q(c.id)+")'><i class='"+(clk?"fas":"far")+" fa-heart'></i><span>"+clcnt+"</span></button>"+(mine?"<button class='vv-cdel' onclick='vvDelComment("+Q(c.id)+")'><i class='fas fa-trash'></i> ডিলিট</button>":"")+"</div></div></div>";
-  }).join("");
-}
-function vvSubmitComment(){
-  if(!FBM){toast("Not connected");return}
-  var vid=VV.activeVid,inp=$("vvCmIn"),txt=inp?inp.value.trim():"";
-  if(!vid||!txt)return;if(txt.length>300){toast("কমেন্ট অনেক বড়!");return}
-  var btn=$("vvCmBtn");if(btn)btn.disabled=true;
-  col("vipComments").add({videoId:vid,uid:ME.id,user_name:String(ME.n||"User").slice(0,50),username:ME.u||"",photo_url:ME.photo||"",text:txt,is_owner:vvIsOwner(),created_at:Date.now(),ts:TS()}).then(function(){
-    if(inp)inp.value="";toast("✅ কমেন্ট যোগ হয়েছে!",1);if(btn)btn.disabled=false;
-  }).catch(function(){if(btn)btn.disabled=false;toast("কমেন্ট পাঠানো যায়নি")});
-}
-function vvDelComment(cid){
-  if(!FBM||!confirm("কমেন্ট ডিলিট করবেন?"))return;
-  col("vipComments").doc(cid).delete().then(function(){toast("কমেন্ট ডিলিট হয়েছে",1)}).catch(function(){toast("ডিলিট করা যায়নি")});
-}
-function vvToggleCommentLike(cid){
-  vvLoadLocal();
-  var vid=VV.activeVid,docId=cid+"_"+ME.id;if(!vid)return;
-  if(VV.myCLikes[cid]){
-    delete VV.myCLikes[cid];VV.cLikes[cid]=Math.max(0,(VV.cLikes[cid]||1)-1);
-    vvSaveCLikes();if(FBM)col("vipCommentLikes").doc(docId).delete().catch(function(){});
-  }else{
-    VV.myCLikes[cid]=1;VV.cLikes[cid]=(VV.cLikes[cid]||0)+1;
-    vvSaveCLikes();if(FBM)col("vipCommentLikes").doc(docId).set({videoId:vid,commentId:cid,uid:ME.id,ts:TS()}).catch(function(){});
-  }
-  vvRenderComments();
-}
-function vvDrawSingle(id){
-  var v=VV.videos.filter(function(x){return x.id===id||x.id==="-"+id||x.id.replace(/^-/,"")===id})[0];
-  if(!v)return;
-  var box=$("vvSingle");
-  if(!box){box=document.createElement("div");box.id="vvSingle";box.className="vv-single";document.body.appendChild(box)}
-  VV.singleId=v.id;box.classList.add("on");
-  box.innerHTML="<button class='vv-back' onclick='vvCloseSingle()'><i class='fas fa-arrow-left'></i> ফিরে যান</button>"+vvCardHtml(v);
-}
-function vvCloseSingle(){
-  VV.singleId=null;var box=$("vvSingle");if(box)box.classList.remove("on");
-  if(cur==="vipvideo")vvRenderCards();
-}
-
-/* ===== VIP Video Watch Ad (Uses ONLY User App & Admin Panel Ad Networks) ===== */
-function vvShowOv(title,sub,mode){
-  vvEnsureModals();var o=$("vvOv"),lc=$("vvLcont"),li=$("vvLico"),lt=$("vvLtxt"),ls=$("vvLsub"),oa=$("vvOacts");
-  o.classList.add("on");
-  lc.className="vv-lcont"+(mode==="ok"?" ok":mode==="err"?" err":"");
-  li.innerHTML=mode==="ok"?"<i class='fas fa-check-circle'></i>":mode==="err"?"<i class='fas fa-times-circle'></i>":"<i class='fas fa-crown'></i>";
-  lt.className="vv-ltxt"+(mode==="ok"?" ok":mode==="err"?" err":"");
-  lt.textContent=title;ls.textContent=sub;
-  oa.className="vv-oacts"+(mode==="err"?" on":"");
-}
-function vvHideOv(){if($("vvOv"))$("vvOv").classList.remove("on")}
-function vvPlayAdminAd(onOk,onFail){
-  if(!FBM){onFail("সার্ভারের সাথে কানেক্ট করা নেই");return}
-  if(AD_BUSY){onFail("একটি অ্যাড চলছে, একটু অপেক্ষা করুন");return}
-  var nets=adNets("vip_video");if(!nets.length)nets=adNets("game_before");if(!nets.length)nets=adNets("earn");
-  if(!nets.length){onFail("অ্যাডমিন প্যানেলে কোনো অ্যাড নেটওয়ার্ক চালু নেই");return}
-  AD_BUSY=1;var start=(+S.adRot||0)%nets.length,i=0;
-  function done(ok,msg){AD_BUSY=0;if(ok)onOk();else onFail(msg||"অ্যাড সম্পূর্ণ হয়নি")}
-  function next(){
-    if(i>=nets.length){done(false,AX.why||"এখন অ্যাড পাওয়া যায়নি");return}
-    var n=nets[(start+i)%nets.length];i++;
-    S.adRot=(nets.indexOf(n)+1)%nets.length;save();
-    vvHideOv();
-    if(n.net==="taddy"){
-      tdShow(n,function(r){if(r==="ok")done(true);else if(r==="cancel")done(false,"অ্যাড আগেই বন্ধ করা হয়েছে");else next()});
-    }else if(n.net==="adsgram"){
-      agShow(n,function(r){if(r==="ok")done(true);else if(r==="cancel")done(false,"অ্যাড আগেই বন্ধ করা হয়েছে");else next()});
-    }else if(safeUrl(n.url)){
-      openU(n.url);
-      adOverlay(n,null,Math.max(3,+n.seconds||CFG.adWait),function(){done(true)},function(){done(false,"অ্যাড আগেই বন্ধ করা হয়েছে")});
-    }else next();
-  }
-  next();
-}
-function vvEnsureLink(v,cb){
-  if(v.download_link){cb();return}
-  col("vipVideos").doc(v.id).get().then(function(d){if(d.exists)v.download_link=d.data().download_link||"";cb()}).catch(function(){cb()});
-}
-function vvWatchAd(vid,req){
-  var v=VV.videos.filter(function(x){return x.id===vid})[0];
-  if(!v){toast("ভিডিও পাওয়া যায়নি!");return}
-  var cnt=vvGetProg(v.id);
-  if(cnt>=req){vvEnsureLink(v,function(){var dl=safeUrl(v.download_link);if(dl)openU(dl);else toast("ডাউনলোড লিংক পাওয়া যায়নি")});return}
-  var lim=(FBM&&+FS.vipDailyLimit>0)?+FS.vipDailyLimit:20;
-  if(vvGetDaily()>=lim){toast("আজকের লিমিট শেষ হয়েছে!");return}
-  if(VV.busy)return;
-  VV.busy=1;VV.session={v:v,req:req};vvEnsureLink(v,function(){});
-  vvRunAd(v,req);
-}
-function vvRunAd(v,req){
-  var cnt=vvGetProg(v.id);
-  vvShowOv("Ad "+(cnt+1)+" / "+req,vvAdminNetLabel()+" • Loading ad...","");
-  vvPlayAdminAd(function(){
-    var s=5;
-    vvShowOv("✅ Ad Completed!","Unlocking in "+s+"s...","ok");
-    var iv=setInterval(function(){
-      s--;
-      if(s>0){if($("vvLsub"))$("vvLsub").textContent="Unlocking in "+s+"s...";return}
-      clearInterval(iv);
-      var np=vvGetProg(v.id)+1;vvSetProg(v.id,np,req);vvIncDaily();
-      if(np>=req&&FBM){
-        try{if(!localStorage.getItem(vvKey("vw_"+v.id))){localStorage.setItem(vvKey("vw_"+v.id),"1");col("vipVideos").doc(v.id).update({view_count:firebase.firestore.FieldValue.increment(1)}).catch(function(){})}}catch(e){}
-      }
-      vvHideOv();VV.busy=0;VV.session=null;
-      toast(np>=req?"🎉 Unlock Successful!":"✅ Ad "+np+"/"+req+" done!",1);
-      if(VV.singleId===v.id)vvDrawSingle(v.id);
-      else if(cur==="vipvideo")vvRenderCards();
-    },1000);
-  },function(why){
-    vvShowOv("❌ Ad Not Available",why||"অ্যাড পাওয়া যায়নি। আবার চেষ্টা করুন।","err");
-  });
-}
-function vvRetryAd(){if(!VV.session){vvHideOv();VV.busy=0;return}vvRunAd(VV.session.v,VV.session.req)}
-function vvCancelAd(){vvHideOv();VV.busy=0;VV.session=null;toast("❌ Ad বাতিল")}
-
-function vvStart(){
-  if(VV.started)return;VV.started=1;vvLoadLocal();
-  try{var w=window.Telegram&&Telegram.WebApp;if(w&&w.CloudStorage){
-    w.CloudStorage.getItem("vv_likes",function(e,val){if(!e&&val){try{JSON.parse(val).forEach(function(id){VV.myLikes[id]=1});vvSaveLikes();if(cur==="vipvideo")vvRenderCards()}catch(x){}}});
-    w.CloudStorage.getItem("vv_clikes",function(e,val){if(!e&&val){try{JSON.parse(val).forEach(function(id){VV.myCLikes[id]=1});vvSaveCLikes()}catch(x){}}});
-  }}catch(e){}
-  function vvFetchOne(pid){
-    /* শেয়ার লিংকের ভিডিও লিস্টে না থাকলে (নতুন ভিডিও) সরাসরি ওই একটা ডকুমেন্ট আনে — মাত্র ১-২ রিড */
-    var ids=[pid,"-"+pid],i=0,fail=function(){toast("ভিডিওটি খুঁজে পাওয়া যায়নি!")};
-    function next(){
-      if(i>=ids.length)return fail();
-      col("vipVideos").doc(ids[i++]).get().then(function(d){
-        if(!d.exists)return next();
-        var v=d.data();v.id=d.id;
-        if(v.active===false)return fail();
-        VV.videos=VV.videos.filter(function(x){return x.id!==v.id});VV.videos.push(v);
-        VV.videos.sort(function(a,b){return tms(b.ts)-tms(a.ts)});
-        vvDrawSingle(v.id);
-      }).catch(fail);
-    }
-    next();
-  }
-  function vvApplyVideos(s){
-    VV.videos=actv(lst(s)).sort(function(a,b){return tms(b.ts)-tms(a.ts)});
-    if(VV.pendingId){VV._pid0=VV.pendingId;var t=VV.videos.filter(function(x){return x.id===VV.pendingId||x.id==="-"+VV.pendingId||x.id.replace(/^-/,"")===VV.pendingId})[0];VV.pendingId=null;if(t)vvDrawSingle(t.id);else vvFetchOne(VV._pid0)}
-    if(VV.singleId)vvDrawSingle(VV.singleId);
-    else if(cur==="vipvideo"){if(VV.tab==="home")vvRenderCards();else if(VV.tab==="liked")draw()}
-  }
-  window.vvLoadVideos=function(force){if(window._vvBusy)return;if(!force&&Date.now()-(window._vvAt||0)<600000)return;window._vvBusy=1;
-  var fin=function(){window._vvBusy=0;window._vvAt=Date.now()};
-  /* ১) GitHub Pages এর videos.json (Firestore রিড লাগে না)  ২) না পেলে আগের মতো Firestore */
-  fetch("videos.json?t="+Math.floor(Date.now()/300000),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
-    if(!j||!Array.isArray(j.v)||!j.v.length)throw 0;
-    fin();vvApplyVideos({docs:j.v.map(function(x){return{id:x.id,data:function(){var o=Object.assign({},x);delete o.id;return o}}})});
-  }).catch(function(){col("vipVideos").get().then(function(s){fin();vvApplyVideos(s)}).catch(fin)})};
-  vvLoadVideos(true);
-  setInterval(function(){if(!document.hidden)vvLoadVideos()},600000);
-  document.addEventListener("visibilitychange",function(){if(!document.hidden)vvLoadVideos()});
-  col("vipFilters").onSnapshot(function(s){
-    VV.filters=actv(lst(s)).sort(function(a,b){return (+a.order||0)-(+b.order||0)});
-    if(cur==="vipvideo"&&VV.tab==="home")draw();
-  },function(){});
-  col("vipLinks").onSnapshot(function(s){
-    VV.links=actv(lst(s)).sort(function(a,b){return (+a.order||0)-(+b.order||0)});
-    if(cur==="vipvideo"&&VV.tab==="links")draw();
-  },function(){});
-  function vvLoadLikes(){col("settings").doc("vipLikes").get().then(function(d){var x=d.exists?d.data():null,mp=Object.assign({},(x&&x.counts)||{});Object.keys(VV.myLikes).forEach(function(k){if(!mp[k])mp[k]=1});VV.likes=mp;if(VV.singleId)vvDrawSingle(VV.singleId);else if(cur==="vipvideo")vvRenderCards()}).catch(function(){})}
-  if(FEAT.likes)col("vipVideoLikes").where("uid","==",ME.id).get().then(function(s){var mine={};s.forEach(function(d){var x=d.data();if(x&&x.videoId)mine[x.videoId]=1});VV.myLikes=Object.assign({},VV.myLikes,mine);vvSaveLikes();vvLoadLikes()}).catch(function(){vvLoadLikes()});
-  if(FEAT.likes)setInterval(function(){if(!document.hidden)vvLoadLikes()},600000);
-  
-}
-var _vvs0=fbStart;fbStart=function(){_vvs0.apply(this,arguments);vvStart()};
-if(FBM)vvStart();
-setInterval(function(){
-  if(document.hidden||(cur!=="vipvideo"&&!VV.singleId))return;
-  var cds=document.querySelectorAll(".vv-cd[data-vid]"),expired=0;
-  for(var i=0;i<cds.length;i++){
-    var id=cds[i].getAttribute("data-vid"),ms=vvLockLeft(id);
-    if(ms<=0){vvGetProg(id);expired=1}
-    else cds[i].textContent="("+vvFmtLeft(ms)+")";
-  }
-  if(expired){
-    toast("⏰ ১০ মিনিট শেষ! ভিডিও আবার লক হয়েছে");
-    if(VV.singleId)vvDrawSingle(VV.singleId);
-    else if(cur==="vipvideo"){if(VV.tab==="liked")draw();else vvRenderCards()}
-  }
-},1000);
-vvDeepLink();
 draw();setTimeout(agSync,1500);setInterval(agSync,60000);
 </script>
 </body>
